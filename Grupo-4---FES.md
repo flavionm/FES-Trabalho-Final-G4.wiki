@@ -21,6 +21,5 @@ Trabalhos Entregues
 ==========
 | Sprint | Atividade | Descrição | Última Atualização| Arquivo
 | ----|--- |--- |----
-| 1 | User Histoy | Histórias de Usuários | 31/03/2019 | [Link]
-(https://docs.google.com/document/d/1QxA6JQTtAVZlU2lFC-sJFHfDIMGmoLepD2abUczUwic/edit?usp=sharing)
+| 1 | User Histoy | Histórias de Usuários | 31/03/2019 | [Link] (https://docs.google.com/document/d/1QxA6JQTtAVZlU2lFC-sJFHfDIMGmoLepD2abUczUwic/edit?usp=sharing)
 | 1 | Fluxo de Execução | - | 31/03/2019 | [Link](https://docs.google.com/document/d/1HYXXxSkECsefKjPfTebncfIGaTsczUvf4aaypPdRF5s/edit?usp=sharing)

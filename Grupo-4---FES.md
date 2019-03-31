@@ -21,4 +21,4 @@ Trabalhos Entregues
 ==========
 
 
-| Sprint | Atividade | Descrição | Última Atualização| Arquivo
+|Sprint | Atividade | Descrição | Última Atualização| Arquivo

@@ -13,7 +13,7 @@ Componentes
 * João Virgílio
 * Kathleen Santana
 * Leonardo Gonçalves
-* Mayara
+* Mayara Martins
 * Vinícius Flores
 
 

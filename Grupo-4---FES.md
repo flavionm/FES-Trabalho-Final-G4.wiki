@@ -20,6 +20,6 @@ Componentes
 Trabalhos Entregues
 ==========
 
-| Atividade | Descrição | Última Atualização| Arquivo
+| Sprint | Atividade | Descrição| Arquivo
 | ----|--- |--- |----
-| 5W2H | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1hNlGVbPs55aWvDBjCaYVoADpCrPITD4OVaH96dvcMHM/edit?usp=sharing)
+| 1 | Proposta de Projeto baseada em 5W2H | 22/08/2018 | [Link](https://docs.google.com/document/d/1hNlGVbPs55aWvDBjCaYVoADpCrPITD4OVaH96dvcMHM/edit?usp=sharing)

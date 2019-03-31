@@ -21,5 +21,5 @@ Trabalhos Entregues
 ==========
 
 | Sprint | Atividade | Descrição| Data de alteração | Arquivo
-| ----|--- |--- |----
+| ----|--- |--- |----|----
 | 1 | User History | Histórias de Uso | 31/03/2019 | [Link](https://docs.google.com/document/d/1QxA6JQTtAVZlU2lFC-sJFHfDIMGmoLepD2abUczUwic/edit?usp=sharing)
